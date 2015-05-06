@@ -1,4 +1,4 @@
-[[Home|Main]]
+[[Home]]
 
 [[Motivation]]
 
