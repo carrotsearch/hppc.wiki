@@ -2,7 +2,7 @@
 
 Check out the documented, up-to-date API examples in the source code:
 
-<https://github.com/carrotsearch/hppc/blob/master/hppc-examples/src/main/java/com/carrotsearch/hppc/examples/>
+<https://github.com/carrotsearch/hppc/tree/master/hppc-examples/src/test/java/com/carrotsearch/hppc/examples>
 
 ### Iterating over container content
 
