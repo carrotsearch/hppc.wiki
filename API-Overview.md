@@ -1,6 +1,12 @@
-While HPPC is not strictly modeled after Java Collections Framework (JCF), we did try to make the APIs look similar enough for comfortable use. One particular JCF feature not found in HPPC is collection views.
+While HPPC is not strictly modeled after Java Collections Framework (JCF), we did try to make the APIs look similar enough for comfortable use. The following data structures are present in the library:
 
-All HPPC classes come in two flavors: one for (almost) every primitive type and one generified for Objects. 
+* array-backed lists,
+* array-backed stacks,
+* array-backed deques,
+* hash sets (and scatter sets),
+* hash maps (and scatter maps).
+
+All HPPC classes come in two flavors: one for (almost) every primitive type and one for Objects (with a generic type). 
 
 Technically, the classes for primitives are automatically generated from the same template as the one for generics. For example, the list template [KTypeArrayList](https://github.com/carrotsearch/hppc/blob/master/hppc/src/main/templates/com/carrotsearch/hppc/KTypeArrayList.java) generates the following (and other) classes:
 
@@ -11,3 +17,5 @@ Technically, the classes for primitives are automatically generated from the sam
 Not every combination makes sense and these are omitted (a list of booleans is technically identically a byte list; probably better represented by a bitset).
 
 There is a diagram of classes and interfaces included in the JavaDocs of each release. See the [[class diagram|HPPC-Class-Diagram]] for the current structure on the master branch.
+
+There are two flavors of associative containers: scatter and hash (sets and maps), the difference is [[explained here|Scatter-Or-Hash]] (and is important).
