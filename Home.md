@@ -8,8 +8,12 @@ HPPC implements typical collections (lists, deques, sets, maps) with specialized
 * FAQ
 * Mailing list
 
-* Sources (github)
-* Changelog
+## Releases
 
-* Download
-* JavaDocs
+* [Version 0.7.0](https://github.com/carrotsearch/hppc/releases/tag/0.7.0), [JavaDoc API](http://carrotsearch.github.io/hppc/releases/0.7.0/api)
+* (older releases at [Maven Central](http://repo1.maven.org/maven2/com/carrotsearch/hppc/) or compilable from source code).
+
+## Source code
+
+* [Sources (github)](https://github.com/carrotsearch/hppc/)
+* [Changelog](https://raw.githubusercontent.com/carrotsearch/hppc/master/CHANGES.txt)
