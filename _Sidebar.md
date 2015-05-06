@@ -3,8 +3,8 @@
 [[Motivation]]
 
 [[API Overview]]
-* [[HPPC-Class-Diagram]]
-* [[Scatter-Or-Hash]]
+* [[Class Diagram|HPPC-Class-Diagram]]
+* [[Scatter Or Hash]]
 
 [[Examples]]
 
