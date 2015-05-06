@@ -1,4 +1,4 @@
-[[Main]]
-[[Motivation]]
-[[Examples]]
-[[FAQ]]
+* [[Main]]
+* [[Motivation]]
+* [[Examples]]
+* [[FAQ]]
