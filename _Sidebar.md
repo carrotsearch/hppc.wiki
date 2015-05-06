@@ -1,9 +1,9 @@
 [[Home]]
 
 [[Motivation]]
-* [[Scatter-Or-Hash]]
 
 [[API Overview]]
+* [[Scatter-Or-Hash]]
 
 [[Examples]]
 
