@@ -1,0 +1,13 @@
+## HPPC API Overview
+
+While HPPC is not strictly modeled after Java Collections Framework (JCF), we did try to make the APIs look similar enough for comfortable use. One particular JCF feature not found in HPPC is collection views.
+
+All HPPC classes come in two flavors: one for (almost) every primitive type and one generified for Objects. 
+
+Technically, the classes for primitives are automatically generated from the same template as the one for generics. For example, the list template [KTypeArrayList](https://github.com/carrotsearch/hppc/blob/master/hppc/src/main/templates/com/carrotsearch/hppc/KTypeArrayList.java) generates the following classes:
+* [ObjectArrayList](http://carrotsearch.github.io/hppc/releases/0.7.0/api/com/carrotsearch/hppc/ObjectArrayList.html)
+* [IntArrayList](http://carrotsearch.github.io/hppc/releases/0.7.0/api/com/carrotsearch/hppc/IntArrayList.html)
+* [ByteArrayList](http://carrotsearch.github.io/hppc/releases/0.7.0/api/com/carrotsearch/hppc/ByteArrayList.html)
+and others. Not every combination makes sense; these are omitted (a list of booleans is technically identical yo a byte list; probably better represented by a bitset).
+
+There is a diagram of classes and interfaces included in the JavaDocs of each release. See [[Class Diagram]] for the current structure on the master branch.
