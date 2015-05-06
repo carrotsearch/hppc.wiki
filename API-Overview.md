@@ -6,7 +6,7 @@ While HPPC is not strictly modeled after Java Collections Framework (JCF), we di
 * hash sets (and scatter sets),
 * hash maps (and scatter maps).
 
-All HPPC classes come in two flavors: one for (almost) every primitive type and one for Objects (with a generic type). 
+The [JavaDocs of each release](https://github.com/carrotsearch/hppc/releases) contain a nice overview of these, but in general all HPPC classes come in two flavors: one for (almost) every primitive type and one for Objects (with a generic type). 
 
 Technically, the classes for primitives are automatically generated from the same template as the one for generics. For example, the list template [KTypeArrayList](https://github.com/carrotsearch/hppc/blob/master/hppc/src/main/templates/com/carrotsearch/hppc/KTypeArrayList.java) generates the following (and other) classes:
 
