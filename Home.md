@@ -3,7 +3,7 @@
 HPPC implements typical collections (lists, deques, sets, maps) with specialized versions that store primitive types without boxing them as objects. This results in better memory utilization and increased performance.
 
 * [[Motivation]]
-* Examples
+* [[Examples]]
 * [[FAQ]]
 
 ## Releases
