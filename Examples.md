@@ -10,4 +10,4 @@ Technically, the classes for primitives are automatically generated from the sam
 * [ByteArrayList](http://carrotsearch.github.io/hppc/releases/0.7.0/api/com/carrotsearch/hppc/ByteArrayList.html)
 and others. Not every combination makes sense; these are omitted (a list of booleans is technically identical yo a byte list; probably better represented by a bitset).
 
-There is a diagram of classes and interfaces included in the JavaDocs of each release. See [[Class Diagram]] for the current structure on the master branch.
+There is a diagram of classes and interfaces included in the JavaDocs of each release. See the [[class diagram|HPPC-Class-Diagram]] for the current structure on the master branch.
