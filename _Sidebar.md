@@ -2,6 +2,8 @@
 
 [[Motivation]]
 
+[[API Overview]]
+
 [[Examples]]
 
 [[FAQ]]
