@@ -16,5 +16,4 @@ HPPC implements typical collections (lists, deques, sets, maps) with specialized
 
 * [Sources (github)](https://github.com/carrotsearch/hppc/)
 * [Changelog](https://raw.githubusercontent.com/carrotsearch/hppc/master/CHANGES.txt)
-* [Bug tracker](https://issues.carrot2.org/browse/HPPC/)
-* [Mailing list](https://groups.google.com/forum/#!forum/java-high-performance-primitive-collections)
+* [Bug tracker](https://github.com/carrotsearch/hppc/issues)
